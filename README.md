@@ -27,7 +27,6 @@ Multimodal Emotional Mediation Architecture for Adaptive Music Generation
 - 🧠 Patent (WIPO – PCT)  
   https://patentscope.wipo.int/search/en/detail.jsf?docId=WO26038067
 ---
-   https://github.com/parviz-rasoulzadeh/soulfej
 ## Skills
 
 - Machine Learning / Deep Learning
