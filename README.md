@@ -10,6 +10,7 @@ WIPO (PCT) Patent Holder – WO/2026/038067
 ## Soulfej AI System
 
 Multimodal Emotional Mediation Architecture for Adaptive Music Generation
+A novel architecture that transforms human emotional context into adaptive music generation in real time.
 
 - Combines text, behavior, and contextual signals
 - Infers emotional state (valence-arousal)
